@@ -1,0 +1,773 @@
+{
+  "rooms": [
+    {
+      "name": "Den",
+      "chessPiece": "Pawn",
+      "color": "Gold",
+      "id": "imported-1766949183711-0"
+    },
+    {
+      "name": "Drawing Room",
+      "chessPiece": "Pawn",
+      "color": "Gold",
+      "id": "imported-1766949183711-1"
+    },
+    {
+      "name": "Dining Room",
+      "chessPiece": "Pawn",
+      "color": "Gold",
+      "id": "imported-1766949183711-2"
+    },
+    {
+      "name": "Nursery",
+      "chessPiece": "Pawn",
+      "color": "Gold",
+      "id": "imported-1766949183711-3"
+    },
+    {
+      "name": "Storeroom",
+      "chessPiece": "Pawn",
+      "color": "Gold",
+      "id": "imported-1766949183711-4"
+    },
+    {
+      "name": "Parlor",
+      "chessPiece": "Pawn",
+      "color": "Black",
+      "id": "imported-1766949183711-5"
+    },
+    {
+      "name": "Solarium",
+      "chessPiece": "Pawn",
+      "color": "Black",
+      "id": "imported-1766949183711-6"
+    },
+    {
+      "name": "Secret Passage",
+      "chessPiece": "Pawn",
+      "color": "Black",
+      "id": "imported-1766949183711-7"
+    },
+    {
+      "name": "Chapel",
+      "chessPiece": "Bishop",
+      "color": "White",
+      "id": "imported-1766949183711-8"
+    },
+    {
+      "name": "Nook",
+      "chessPiece": "Rook",
+      "color": "White",
+      "id": "imported-1766949183711-9"
+    },
+    {
+      "name": "Observatory",
+      "chessPiece": "Knight",
+      "color": "White",
+      "id": "imported-1766949183711-10"
+    },
+    {
+      "name": "Archives",
+      "chessPiece": null,
+      "color": null,
+      "id": "imported-1766949183711-11"
+    },
+    {
+      "name": "Ballroom",
+      "chessPiece": null,
+      "color": null,
+      "id": "imported-1766949183711-12"
+    },
+    {
+      "name": "Bedroom",
+      "chessPiece": null,
+      "color": null,
+      "id": "imported-1766949183711-13"
+    },
+    {
+      "name": "Bedroom Closet",
+      "chessPiece": null,
+      "color": null,
+      "id": "imported-1766949183711-14"
+    },
+    {
+      "name": "Bunk Room",
+      "chessPiece": null,
+      "color": null,
+      "id": "imported-1766949183711-15"
+    },
+    {
+      "name": "Boudoir",
+      "chessPiece": null,
+      "color": null,
+      "id": "imported-1766949183711-16"
+    },
+    {
+      "name": "Boiler Room",
+      "chessPiece": null,
+      "color": null,
+      "id": "imported-1766949183711-17"
+    },
+    {
+      "name": "Commissary",
+      "chessPiece": null,
+      "color": null,
+      "id": "imported-1766949183711-18"
+    },
+    {
+      "name": "Corridor",
+      "chessPiece": null,
+      "color": null,
+      "id": "imported-1766949183711-19"
+    },
+    {
+      "name": "Coat Check",
+      "chessPiece": null,
+      "color": null,
+      "id": "imported-1766949183711-20"
+    },
+    {
+      "name": "Closet",
+      "chessPiece": null,
+      "color": null,
+      "id": "imported-1766949183711-21"
+    },
+    {
+      "name": "Entrance Hall",
+      "chessPiece": null,
+      "color": null,
+      "id": "imported-1766949183711-22"
+    },
+    {
+      "name": "The Foundation",
+      "chessPiece": null,
+      "color": null,
+      "id": "imported-1766949183711-23"
+    },
+    {
+      "name": "Gallery",
+      "chessPiece": null,
+      "color": null,
+      "id": "imported-1766949183711-24"
+    },
+    {
+      "name": "Library",
+      "chessPiece": null,
+      "color": null,
+      "id": "imported-1766949183711-25"
+    },
+    {
+      "name": "Pantry",
+      "chessPiece": null,
+      "color": null,
+      "id": "imported-1766949183711-26"
+    },
+    {
+      "name": "The Pool",
+      "chessPiece": null,
+      "color": null,
+      "id": "imported-1766949183711-27"
+    },
+    {
+      "name": "Pump Room",
+      "chessPiece": null,
+      "color": null,
+      "id": "imported-1766949183711-28"
+    },
+    {
+      "name": "Music Room",
+      "chessPiece": null,
+      "color": null,
+      "id": "imported-1766949183711-29"
+    },
+    {
+      "name": "Spare Room",
+      "chessPiece": null,
+      "color": null,
+      "id": "imported-1766949183711-30"
+    },
+    {
+      "name": "Workshop",
+      "chessPiece": null,
+      "color": null,
+      "id": "imported-1766949183711-31"
+    },
+    {
+      "id": "1766949536734",
+      "name": "Gymnasium",
+      "chessPiece": null,
+      "color": null
+    },
+    {
+      "id": "1766949750858",
+      "name": "Darkroom",
+      "chessPiece": null,
+      "color": null
+    },
+    {
+      "id": "1766949794606",
+      "name": "Walk-in Closet",
+      "chessPiece": "Pawn",
+      "color": "Black"
+    },
+    {
+      "id": "1766949858404",
+      "name": "Conference Room",
+      "chessPiece": null,
+      "color": null
+    },
+    {
+      "id": "1766969525378",
+      "name": "Maid's Chamber",
+      "chessPiece": null,
+      "color": null
+    },
+    {
+      "id": "1766969533645",
+      "name": "Billiard Room",
+      "chessPiece": null,
+      "color": null
+    },
+    {
+      "id": "1766969539079",
+      "name": "Garage",
+      "chessPiece": null,
+      "color": null
+    },
+    {
+      "id": "1766969543344",
+      "name": "Laboratory",
+      "chessPiece": null,
+      "color": null
+    },
+    {
+      "id": "1766969776953",
+      "name": "Aquarium",
+      "chessPiece": null,
+      "color": null
+    },
+    {
+      "id": "1766969781653",
+      "name": "Sauna",
+      "chessPiece": null,
+      "color": null
+    },
+    {
+      "id": "1766969791303",
+      "name": "Rumpus Room",
+      "chessPiece": "Bishop",
+      "color": "Black"
+    },
+    {
+      "id": "1766969795878",
+      "name": "Locker Room",
+      "chessPiece": null,
+      "color": null
+    },
+    {
+      "id": "1766969810803",
+      "name": "Antechamber",
+      "chessPiece": null,
+      "color": null
+    },
+    {
+      "id": "1766969813619",
+      "name": "Room 46",
+      "chessPiece": null,
+      "color": null
+    },
+    {
+      "id": "1766969819036",
+      "name": "West Wing Hall",
+      "chessPiece": null,
+      "color": null
+    },
+    {
+      "id": "1766969841777",
+      "name": "Gift Shop",
+      "chessPiece": null,
+      "color": null
+    },
+    {
+      "id": "1766970815062",
+      "name": "Courtyard",
+      "chessPiece": null,
+      "color": null
+    },
+    {
+      "id": "1766970850819",
+      "name": "Passageway",
+      "chessPiece": null,
+      "color": null
+    },
+    {
+      "id": "1766970886009",
+      "name": "Hallway",
+      "chessPiece": null,
+      "color": null
+    },
+    {
+      "id": "1766970945556",
+      "name": "Guest Bedroom",
+      "chessPiece": "Pawn",
+      "color": "Gold"
+    },
+    {
+      "id": "1766971025871",
+      "name": "Furnace",
+      "chessPiece": null,
+      "color": null
+    },
+    {
+      "id": "1766971044534",
+      "name": "Shrine",
+      "chessPiece": null,
+      "color": null
+    },
+    {
+      "id": "1766971057612",
+      "name": "East Wing Hall",
+      "chessPiece": null,
+      "color": null
+    },
+    {
+      "id": "1766971073619",
+      "name": "Utility Closet",
+      "chessPiece": null,
+      "color": null
+    },
+    {
+      "id": "1766971155103",
+      "name": "Shelter",
+      "chessPiece": null,
+      "color": null
+    },
+    {
+      "id": "1766977877456",
+      "name": "Wine Cellar",
+      "chessPiece": null,
+      "color": null
+    },
+    {
+      "id": "1766978332811",
+      "name": "Lavatory",
+      "chessPiece": null,
+      "color": null
+    },
+    {
+      "id": "1766978982196",
+      "name": "Office",
+      "chessPiece": "King",
+      "color": "White"
+    },
+    {
+      "id": "1766979440866",
+      "name": "Kitchen",
+      "chessPiece": null,
+      "color": null
+    },
+    {
+      "id": "1766979715755",
+      "name": "Foyer",
+      "chessPiece": null,
+      "color": null
+    },
+    {
+      "id": "1766979789272",
+      "name": "Study",
+      "chessPiece": "Queen",
+      "color": "Black"
+    },
+    {
+      "id": "1766980119210",
+      "name": "Security",
+      "chessPiece": "Knight",
+      "color": "White"
+    },
+    {
+      "id": "1766980282375",
+      "name": "Tunnel",
+      "chessPiece": "Pawn",
+      "color": "Black"
+    },
+    {
+      "id": "1766980747279",
+      "name": "Servant's Quarters",
+      "chessPiece": null,
+      "color": null
+    },
+    {
+      "id": "1766980820192",
+      "name": "Toolshed",
+      "chessPiece": null,
+      "color": null
+    },
+    {
+      "id": "1766980889993",
+      "name": "Patio",
+      "chessPiece": null,
+      "color": null
+    },
+    {
+      "id": "1766981145748",
+      "name": "Veranda",
+      "chessPiece": null,
+      "color": null
+    },
+    {
+      "id": "1766981283775",
+      "name": "Greenhouse",
+      "chessPiece": null,
+      "color": null
+    },
+    {
+      "id": "1766981652315",
+      "name": "Hovel",
+      "chessPiece": null,
+      "color": null
+    },
+    {
+      "id": "1766982101910",
+      "name": "Locksmith",
+      "chessPiece": null,
+      "color": null
+    },
+    {
+      "id": "1766982266310",
+      "name": "Weight Room",
+      "chessPiece": null,
+      "color": null
+    },
+    {
+      "id": "1766982777942",
+      "name": "Her Ladyship's Chamber",
+      "chessPiece": "Queen",
+      "color": "White"
+    },
+    {
+      "id": "1766983339072",
+      "name": "Rotunda",
+      "chessPiece": null,
+      "color": null
+    },
+    {
+      "id": "1766983532075",
+      "name": "Tomb",
+      "chessPiece": null,
+      "color": null
+    },
+    {
+      "id": "1766984228970",
+      "name": "Schoolhouse",
+      "chessPiece": null,
+      "color": null
+    },
+    {
+      "id": "1766984865990",
+      "name": "Great Hall",
+      "chessPiece": null,
+      "color": null
+    },
+    {
+      "id": "1766987419206",
+      "name": "Drafting Studio",
+      "chessPiece": "Pawn",
+      "color": "Black"
+    },
+    {
+      "id": "1766988615303",
+      "name": "Terrace",
+      "chessPiece": null,
+      "color": null
+    },
+    {
+      "id": "1766990246707",
+      "name": "Laundry Room",
+      "chessPiece": null,
+      "color": null
+    },
+    {
+      "id": "1767021229065",
+      "name": "Master Bedroom",
+      "chessPiece": null,
+      "color": null
+    },
+    {
+      "id": "1767021237069",
+      "name": "Mail Room",
+      "chessPiece": null,
+      "color": null
+    },
+    {
+      "id": "1767021328574",
+      "name": "Casino",
+      "chessPiece": null,
+      "color": null
+    },
+    {
+      "id": "1767021784626",
+      "name": "Freezer",
+      "chessPiece": null,
+      "color": null
+    },
+    {
+      "id": "1767023259911",
+      "name": "Trading Post",
+      "chessPiece": null,
+      "color": null
+    },
+    {
+      "id": "1767023261819",
+      "name": "Root Cellar",
+      "chessPiece": null,
+      "color": null
+    }
+  ],
+  "grid": [
+    [
+      {
+        "roomName": "",
+        "chessPiece": null,
+        "color": null
+      },
+      {
+        "roomName": "",
+        "chessPiece": null,
+        "color": null
+      },
+      {
+        "roomName": "Antechamber",
+        "chessPiece": null,
+        "color": null
+      },
+      {
+        "roomName": "",
+        "chessPiece": null,
+        "color": null
+      },
+      {
+        "roomName": "",
+        "chessPiece": null,
+        "color": null
+      }
+    ],
+    [
+      {
+        "roomName": "",
+        "chessPiece": null,
+        "color": null
+      },
+      {
+        "roomName": "",
+        "chessPiece": null,
+        "color": null
+      },
+      {
+        "roomName": "",
+        "chessPiece": null,
+        "color": null
+      },
+      {
+        "roomName": "",
+        "chessPiece": null,
+        "color": null
+      },
+      {
+        "roomName": "",
+        "chessPiece": null,
+        "color": null
+      }
+    ],
+    [
+      {
+        "roomName": "",
+        "chessPiece": null,
+        "color": null
+      },
+      {
+        "roomName": "",
+        "chessPiece": null,
+        "color": null
+      },
+      {
+        "roomName": "",
+        "chessPiece": null,
+        "color": null
+      },
+      {
+        "roomName": "",
+        "chessPiece": null,
+        "color": null
+      },
+      {
+        "roomName": "",
+        "chessPiece": null,
+        "color": null
+      }
+    ],
+    [
+      {
+        "roomName": "",
+        "chessPiece": null,
+        "color": null
+      },
+      {
+        "roomName": "",
+        "chessPiece": null,
+        "color": null
+      },
+      {
+        "roomName": "",
+        "chessPiece": null,
+        "color": null
+      },
+      {
+        "roomName": "",
+        "chessPiece": null,
+        "color": null
+      },
+      {
+        "roomName": "",
+        "chessPiece": null,
+        "color": null
+      }
+    ],
+    [
+      {
+        "roomName": "",
+        "chessPiece": null,
+        "color": null
+      },
+      {
+        "roomName": "",
+        "chessPiece": null,
+        "color": null
+      },
+      {
+        "roomName": "",
+        "chessPiece": null,
+        "color": null
+      },
+      {
+        "roomName": "",
+        "chessPiece": null,
+        "color": null
+      },
+      {
+        "roomName": "",
+        "chessPiece": null,
+        "color": null
+      }
+    ],
+    [
+      {
+        "roomName": "",
+        "chessPiece": null,
+        "color": null
+      },
+      {
+        "roomName": "",
+        "chessPiece": null,
+        "color": null
+      },
+      {
+        "roomName": "",
+        "chessPiece": null,
+        "color": null
+      },
+      {
+        "roomName": "",
+        "chessPiece": null,
+        "color": null
+      },
+      {
+        "roomName": "",
+        "chessPiece": null,
+        "color": null
+      }
+    ],
+    [
+      {
+        "roomName": "",
+        "chessPiece": null,
+        "color": null
+      },
+      {
+        "roomName": "",
+        "chessPiece": null,
+        "color": null
+      },
+      {
+        "roomName": "",
+        "chessPiece": null,
+        "color": null
+      },
+      {
+        "roomName": "",
+        "chessPiece": null,
+        "color": null
+      },
+      {
+        "roomName": "",
+        "chessPiece": null,
+        "color": null
+      }
+    ],
+    [
+      {
+        "roomName": "",
+        "chessPiece": null,
+        "color": null
+      },
+      {
+        "roomName": "",
+        "chessPiece": null,
+        "color": null
+      },
+      {
+        "roomName": "",
+        "chessPiece": null,
+        "color": null
+      },
+      {
+        "roomName": "",
+        "chessPiece": null,
+        "color": null
+      },
+      {
+        "roomName": "",
+        "chessPiece": null,
+        "color": null
+      }
+    ],
+    [
+      {
+        "roomName": "",
+        "chessPiece": null,
+        "color": null
+      },
+      {
+        "roomName": "",
+        "chessPiece": null,
+        "color": null
+      },
+      {
+        "roomName": "Entrance Hall",
+        "chessPiece": null,
+        "color": null
+      },
+      {
+        "roomName": "",
+        "chessPiece": null,
+        "color": null
+      },
+      {
+        "roomName": "",
+        "chessPiece": null,
+        "color": null
+      }
+    ]
+  ],
+  "outerRoom": null,
+  "showSpoilers": false
+}

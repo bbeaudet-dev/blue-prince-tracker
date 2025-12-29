@@ -1,0 +1,136 @@
+// Complete list of all rooms in Blue Prince
+export const ALL_ROOMS = [
+  // Rooms 001-012
+  'The Foundation',
+  'Entrance Hall',
+  'Spare Room',
+  'Rotunda',
+  'Parlor',
+  'Billiard Room',
+  'Gallery',
+  'Room 8',
+  'Closet',
+  'Walk-in Closet',
+  'Attic',
+  'Storeroom',
+  
+  // Rooms 013-024
+  'Nook',
+  'Garage',
+  'Music Room',
+  'Locker Room',
+  'Den',
+  'Wine Cellar',
+  'Trophy Room',
+  'Ballroom',
+  'Pantry',
+  'Rumpus Room',
+  'Vault',
+  'Office',
+  
+  // Rooms 025-036
+  'Drawing Room',
+  'Study',
+  'Library',
+  'Chamber of Mirrors',
+  'The Pool',
+  'Drafting Studio',
+  'Utility Closet',
+  'Boiler Room',
+  'Pump Room',
+  'Security',
+  'Workshop',
+  'Laboratory',
+  
+  // Rooms 037-046
+  'Sauna',
+  'Coat Check',
+  'Mail Room',
+  'Freezer',
+  'Dining Room',
+  'Observatory',
+  'Conference Room',
+  'Aquarium',
+  'Antechamber',
+  'Room 46',
+  
+  // Bedrooms
+  'Bedroom',
+  'Boudoir',
+  'Guest Bedroom',
+  'Nursery',
+  'Servant\'s Quarters',
+  'Bunk Room',
+  'Her Ladyship\'s Chamber',
+  'Master Bedroom',
+  
+  // Hallways
+  'Hallway',
+  'West Wing Hall',
+  'East Wing Hall',
+  'Corridor',
+  'Passageway',
+  'Secret Passage',
+  'Foyer',
+  'Great Hall',
+  
+  // Green Rooms
+  'Terrace',
+  'Patio',
+  'Courtyard',
+  'Cloister',
+  'Veranda',
+  'Greenhouse',
+  'Morning Room',
+  'Secret Garden',
+  
+  // Shops
+  'Commissary',
+  'Kitchen',
+  'Locksmith',
+  'Showroom',
+  'Laundry Room',
+  'Bookshop',
+  'The Armory',
+  'Gift Shop',
+  
+  // Red Rooms
+  'Lavatory',
+  'Chapel',
+  'Maid\'s Chamber',
+  'Archives',
+  'Gymnasium',
+  'Darkroom',
+  'Weight Room',
+  'Furnace',
+  
+  // Studio Additions
+  'Dovecote',
+  'The Kennel',
+  'Clock Tower',
+  'Classroom',
+  'Solarium',
+  'Dormitory',
+  'Vestibule',
+  'Casino',
+  
+  // Found Floorplans
+  'Planetarium',
+  'Mechanarium',
+  'Treasure Trove',
+  'Throne Room',
+  'Tunnel',
+  'Conservatory',
+  'Lost & Found',
+  'Closed Exhibit',
+  
+  // Outer Rooms
+  'Toolshed',
+  'Shelter',
+  'Schoolhouse',
+  'Shrine',
+  'Root Cellar',
+  'Hovel',
+  'Trading Post',
+  'Tomb',
+];

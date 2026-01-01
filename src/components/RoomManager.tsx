@@ -16,13 +16,11 @@ export default function RoomManager() {
   const [editNotes, setEditNotes] = useState('');
   
   const [searchTerm, setSearchTerm] = useState('');
-  const [showSpoilers, setShowSpoilers] = useState(false);
   const [sortBy, setSortBy] = useState<'name' | 'piece' | 'color' | null>(null);
   const [sortDirection, setSortDirection] = useState<'asc' | 'desc'>('asc');
 
   useEffect(() => {
     setRooms(storage.getRooms());
-    setShowSpoilers(storage.getShowSpoilers());
   }, []);
 
   const handleEditRoom = (room: Room) => {
@@ -108,12 +106,6 @@ export default function RoomManager() {
     return 0;
   });
 
-  const toggleSpoilers = () => {
-    const newValue = !showSpoilers;
-    setShowSpoilers(newValue);
-    storage.setShowSpoilers(newValue);
-  };
-
   const getSortIcon = (column: 'name' | 'piece' | 'color') => {
     if (sortBy !== column) {
       return <span className="text-gray-400">↕</span>;
@@ -122,25 +114,15 @@ export default function RoomManager() {
   };
 
   return (
-    <div>
+    <div className="bg-white rounded-lg shadow p-4">
       <div className="flex justify-between items-center mb-4">
-        <h2 className="text-base font-bold">Room Management</h2>
-        <button
-          onClick={toggleSpoilers}
-          className={`px-3 py-1.5 text-sm rounded-md transition-colors ${
-            showSpoilers
-              ? 'bg-yellow-600 text-white hover:bg-yellow-700'
-              : 'bg-gray-200 text-gray-700 hover:bg-gray-300'
-          }`}
-        >
-          {showSpoilers ? 'Hide Spoilers' : 'Show Spoilers'}
-      </button>
+        <h2 className="text-base font-bold text-gray-900">Room List</h2>
       </div>
 
       {/* Edit Room Modal/Form */}
       {editingRoom && (
-        <div className="bg-white rounded-lg shadow p-4 mb-6">
-          <h3 className="text-base font-semibold mb-3">Edit Room</h3>
+        <div className="bg-gray-50 rounded-lg shadow p-4 mb-6">
+          <h3 className="text-base font-semibold mb-3 text-gray-900">Edit Room</h3>
           <div className="grid grid-cols-1 md:grid-cols-4 gap-4 mb-4">
             <input
               type="text"
@@ -152,7 +134,7 @@ export default function RoomManager() {
             <select
               value={editChessPiece || ''}
               onChange={(e) => setEditChessPiece(e.target.value as ChessPiece)}
-              className="px-3 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500 text-gray-900 text-sm"
+              className="px-3 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500 text-gray-900 bg-white text-sm"
             >
               {CHESS_PIECES.map(piece => (
                 <option key={piece || 'none'} value={piece || ''}>
@@ -164,7 +146,7 @@ export default function RoomManager() {
               value={editColor || ''}
               onChange={(e) => setEditColor(e.target.value as ChessColor)}
               disabled={!editChessPiece}
-              className="px-3 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500 disabled:bg-gray-100 disabled:cursor-not-allowed text-gray-900 text-sm"
+              className="px-3 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500 bg-white disabled:bg-gray-100 disabled:cursor-not-allowed text-gray-900 text-sm"
             >
               {COLORS.map(color => (
                 <option key={color || 'none'} value={color || ''}>

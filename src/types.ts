@@ -22,3 +22,22 @@ export interface OuterRoom {
   chessPiece: ChessPiece;
   color: ChessColor;
 }
+
+export interface ChessPieceTracker {
+  foundPieces: {
+    King: { row: number; col: number } | null;
+    Queen: { row: number; col: number } | null;
+    Rook: { row: number; col: number } | null;
+    Bishop: { row: number; col: number } | null;
+    Knight: { row: number; col: number } | null;
+    Pawn: { row: number; col: number } | null;
+  };
+}
+
+export interface PaintingPuzzle {
+  word1: string;
+  word2: string;
+  letter: string | null;
+}
+
+export type PaintingGrid = (PaintingPuzzle | null)[][];

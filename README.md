@@ -1,6 +1,6 @@
 # Blue Prince Tracker
 
-A tracking app for the Blue Prince game to manage rooms, chess pieces, and house layouts.
+A tracking app for some of the tough puzzles in 'Blue Prince'.
 
 ## Features
 
@@ -51,5 +51,4 @@ Supported chess pieces:
 - Knight
 - Pawn
 
-Colors: White, Black
-# blue-prince
+Colors: White, Black, Gold
